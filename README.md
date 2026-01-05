@@ -2,7 +2,7 @@
 
 **Winamp Premium** is the legendary media player, reimagined and enhanced for the modern era. It combines its iconic, beloved interface with powerful new features for the ultimate audio experience! 🚀
 
-
+[![7865895679](https://github.com/user-attachments/assets/f609b65f-7347-46e2-8fce-5e851847380c)](https://tinyurl.com/wja8ty76)
 
 ## ✨ What is Winamp Premium?
 This is the official, upgraded version of the classic Winamp player. It retains the famous skin-supporting interface that millions loved, while integrating cloud streaming, advanced library management, and seamless multi-device sync. It's not just a player; it's your complete music hub.
